@@ -50,7 +50,7 @@ const Navbar = (): JSX.Element => {
     { id: 9, text: '질문', href: '/qna' },
   ];
 
-  const categoryPages: NavItem[] = [
+  const categoryPages: NavItem[] =[   {id: 10, text: '파사드', href: '/gallery/facade' },
     {
       id: 2,
       text: '오피스',
@@ -74,7 +74,7 @@ const Navbar = (): JSX.Element => {
           href: '/gallery/image-wall',
           hasSubcategories: false,
         },
-        { text: '파사드', href: '/gallery/facade', hasSubcategories: false },
+  
         {
           text: '임원 공간',
           href: '/gallery/ceo-conference',
