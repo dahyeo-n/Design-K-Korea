@@ -147,7 +147,9 @@ const GalleryCategory = (): JSX.Element => {
               item => !item.name.includes('.'),
             );
 
-            for (const subfolder of subfolders) {if (categoryId === 'office' && subfolder.name === 'facade') continue;
+            for (const subfolder of subfolders) {
+              if (categoryId === 'office' && subfolder.name === 'facade')
+                continue;
               // office의 경우 isometric 폴더 안의 하위 폴더들까지 확인
               if (categoryId === 'office' && subfolder.name === 'isometric') {
                 const { data: isometricData } = await supabase.storage
