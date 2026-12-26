@@ -101,7 +101,7 @@ const QnaFormModal = ({ onClose, onSuccess }: QnaFormModalProps) => {
         <div className="relative rounded-t-2xl overflow-hidden flex-shrink-0">
           <div className="relative h-48 md:h-56">
             <Image
-              src="/qna-cover.jpg"
+              src="/qna-cover.webp"
               alt="Q&A Cover"
               fill
               priority

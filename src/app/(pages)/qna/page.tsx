@@ -80,7 +80,7 @@ const QNAMain = () => {
     <main className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
       <section className="relative max-w-6xl mx-auto h-48 md:h-64">
         <Image
-          src="/qna-cover.jpg"
+          src="/qna-cover.webp"
           alt="Q&A Cover"
           fill
           priority

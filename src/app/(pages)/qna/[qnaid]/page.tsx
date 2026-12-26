@@ -155,7 +155,7 @@ const QNADetail = () => {
       {/* 헤더 커버 이미지 */}
       <div className="relative max-w-6xl mx-auto h-48 md:h-64">
         <Image
-          src="/qna-cover.jpg"
+          src="/qna-cover.webp"
           alt="Q&A Cover"
           fill
           priority

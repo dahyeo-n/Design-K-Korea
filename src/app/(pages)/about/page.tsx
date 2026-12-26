@@ -131,7 +131,7 @@ const About = () => {
           {/* TODO: 나중에 지도 API로 변경 */}
           <div className="relative w-full h-80 rounded-xl overflow-hidden shadow-md">
             <Image
-              src="/office-location.png"
+              src="/office-location.webp"
               alt="회사 위치 지도"
               fill
               className="object-cover"

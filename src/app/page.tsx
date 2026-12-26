@@ -49,7 +49,7 @@ const Main = (): JSX.Element => {
       <div>
         <section className="relative w-full min-h-screen flex items-center justify-start px-6 md:px-20 lg:px-60">
           <Image
-            src="/main-cover.png"
+            src="/main-cover.webp"
             alt="main cover"
             fill
             priority
@@ -93,7 +93,7 @@ const Main = (): JSX.Element => {
           <div className="flex flex-col md:flex-row items-center gap-10 max-w-[1500px] w-full">
             <div className="flex-1 w-full">
               <Image
-                src="/main-cover.png"
+                src="/main-cover.webp"
                 alt="제3의 공간 인테리어 예시"
                 className="w-full h-auto rounded-xl shadow-lg object-cover"
                 width={1000}
